@@ -1,0 +1,111 @@
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f4f6f9;
+    color:#333;
+}
+
+/* HEADER */
+
+header{
+    background:#2c3e50;
+    color:white;
+    text-align:center;
+    padding:30px 10px;
+}
+
+header h1{
+    margin:0;
+    font-size:32px;
+}
+
+header p{
+    margin-top:8px;
+}
+
+/* SECTION */
+
+section{
+    max-width:900px;
+    margin:30px auto;
+    padding:0 20px;
+}
+
+/* JUDUL */
+
+h2{
+    border-bottom:2px solid #ddd;
+    padding-bottom:5px;
+    margin-bottom:15px;
+    color:#2c3e50;
+}
+
+/* CARD */
+
+.card{
+    background:white;
+    padding:15px;
+    margin-bottom:15px;
+    border-radius:8px;
+    box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* LIST */
+
+ul{
+    padding-left:20px;
+    margin-top:8px;
+}
+
+/* SKILLS */
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    padding-left:0;
+}
+
+.skills li{
+    list-style:none;
+    background:#3498db;
+    color:white;
+    padding:6px 12px;
+    border-radius:5px;
+    font-size:13px;
+}
+
+/* LINK */
+
+a{
+    color:#3498db;
+    text-decoration:none;
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    background:#2c3e50;
+    color:white;
+    padding:12px;
+}
+
+/* Contact */
+.contact{
+margin-top:10px;
+}
+
+.contact-item{
+display:grid;
+grid-template-columns:90px 10px auto;
+margin-bottom:5px;
+}
+
+.label{
+font-weight:600;
+}
+
+.colon{
+text-align:center;
+}
